@@ -1,0 +1,19 @@
+{
+  "name": "pizza-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "db:create": "node ./database/db_init.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite3": "^5.1.7",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
